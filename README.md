@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CXCA790505MYNNSD00
+CXCA790505MYNNSD00
